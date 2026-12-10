@@ -825,7 +825,7 @@
       },
       "error": {
         "invalid_contact": "Použijte unikátní jméno a klapku. Běžný kontakt vyžaduje číslo nebo SIP adresu; kontakt typu Automatizace je nesmí obsahovat.",
-        "invalid_sip_profile": "Vyberte platný profil SIP. Výslovné volby zvuku Dahua vyžadují profil Dahua. Kontakty typu Automation nemohou používat profily zařízení."
+        "invalid_sip_profile": "Vyberte platný profil SIP. Výslovné volby zvuku Dahua vyžadují profil Dahua. Kontakty typu Automatizace nemohou používat profily zařízení."
       },
       "abort": {
         "reconfigure_successful": "Contact updated"
