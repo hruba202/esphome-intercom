@@ -440,8 +440,8 @@
               "allow_external_calls": "Může volat na externí čísla"
             },
             "data_description": {
-              "outbound_caller_id": "Číslo zobrazované u odchozích hovorů. Prázdné pole použije obvyklou identitu. Odchozí linka může nastavit vlastní číslo.",
-              "outbound_caller_name": "Jméno zobrazované u odchozích hovorů. Prázdné pole použije obvyklé jméno. Odchozí linka ho může nahradit.",
+              "outbound_caller_id": "Číslo zobrazované u odchozích hovorů. Prázdné pole použije obvyklou identitu. Odchozí trunk může nastavit vlastní číslo.",
+              "outbound_caller_name": "Jméno zobrazované u odchozích hovorů. Prázdné pole použije obvyklé jméno. Odchozí trunk ho může nahradit.",
               "allow_external_calls": "Povolit tomuto účtu odchozí hovory přes SIP trunky. Interní a příchozí hovory zůstávají dostupné."
             }
           },
@@ -641,8 +641,8 @@
                 "allow_external_calls": "Může volat na externí čísla"
               },
               "data_description": {
-                "outbound_caller_id": "Číslo zobrazované u odchozích hovorů. Prázdné pole použije obvyklou identitu. Odchozí linka může nastavit vlastní číslo.",
-                "outbound_caller_name": "Jméno zobrazované u odchozích hovorů. Prázdné pole použije obvyklé jméno. Odchozí linka ho může nahradit.",
+                "outbound_caller_id": "Číslo zobrazované u odchozích hovorů. Prázdné pole použije obvyklou identitu. Odchozí trunk může nastavit vlastní číslo.",
+                "outbound_caller_name": "Jméno zobrazované u odchozích hovorů. Prázdné pole použije obvyklé jméno. Odchozí trunk ho může nahradit.",
                 "allow_external_calls": "Povolit tomuto účtu odchozí hovory přes SIP trunky. Interní a příchozí hovory zůstávají dostupné."
               }
             },
@@ -728,8 +728,8 @@
                 "allow_external_calls": "Může volat na externí čísla"
               },
               "data_description": {
-                "outbound_caller_id": "Číslo zobrazované u odchozích hovorů. Prázdné pole použije obvyklou identitu. Odchozí linka může nastavit vlastní číslo.",
-                "outbound_caller_name": "Jméno zobrazované u odchozích hovorů. Prázdné pole použije obvyklé jméno. Odchozí linka ho může nahradit.",
+                "outbound_caller_id": "Číslo zobrazované u odchozích hovorů. Prázdné pole použije obvyklou identitu. Odchozí trunk může nastavit vlastní číslo.",
+                "outbound_caller_name": "Jméno zobrazované u odchozích hovorů. Prázdné pole použije obvyklé jméno. Odchozí trunk ho může nahradit.",
                 "allow_external_calls": "Povolit tomuto účtu odchozí hovory přes SIP trunky. Interní a příchozí hovory zůstávají dostupné."
               }
             },
@@ -1294,8 +1294,8 @@
                 "allow_external_calls": "Může volat na externí čísla"
               },
               "data_description": {
-                "outbound_caller_id": "Číslo zobrazované u odchozích hovorů. Prázdné pole použije obvyklou identitu. Odchozí linka může nastavit vlastní číslo.",
-                "outbound_caller_name": "Jméno zobrazované u odchozích hovorů. Prázdné pole použije obvyklé jméno. Odchozí linka ho může nahradit.",
+                "outbound_caller_id": "Číslo zobrazované u odchozích hovorů. Prázdné pole použije obvyklou identitu. Odchozí trunk může nastavit vlastní číslo.",
+                "outbound_caller_name": "Jméno zobrazované u odchozích hovorů. Prázdné pole použije obvyklé jméno. Odchozí trunk ho může nahradit.",
                 "allow_external_calls": "Povolit tomuto účtu odchozí hovory přes SIP trunky. Interní a příchozí hovory zůstávají dostupné."
               }
             },
@@ -3278,7 +3278,7 @@
         },
         "trunk_id": {
           "name": "Odchozí SIP trunk",
-          "description": "Volitelná linka pro účet SIP nebo hlášení. Bez výběru se použije nastavení účtu nebo výchozí trunk. Na jinou linku se automaticky nepřepíná."
+          "description": "Volitelný trunk pro účet SIP nebo hlášení. Bez výběru se použije nastavení účtu nebo výchozí trunk. Na jiný trunk se automaticky nepřepíná."
         },
         "answer_timeout": {
           "name": "Čekat na přijetí",
@@ -3325,7 +3325,7 @@
         },
         "trunk_id": {
           "name": "Odchozí SIP trunk",
-          "description": "Volitelná linka pro externí cíl přesměrování. Bez výběru zachová trunk hovoru nebo nastavení telefonu."
+          "description": "Volitelný trunk pro externí cíl přesměrování. Bez výběru zachová trunk hovoru nebo nastavení telefonu."
         },
         "call_id": {
           "name": "ID hovoru",
@@ -3473,7 +3473,7 @@
         },
         "trunk_id": {
           "name": "Odchozí SIP trunk",
-          "description": "Volitelná nakonfigurovaná odchozí linka pro tento cíl."
+          "description": "Volitelný nakonfigurovaný odchozí trunk pro tento cíl."
         }
       },
       "sections": {
@@ -3503,7 +3503,7 @@
         },
         "trunk_id": {
           "name": "Odchozí SIP trunk",
-          "description": "Volitelná nakonfigurovaná odchozí linka pro tento cíl."
+          "description": "Volitelný nakonfigurovaný odchozí trunk pro tento cíl."
         },
         "ringing_timeout": {
           "name": "Výchozí doba vyzvánění",
@@ -3773,7 +3773,7 @@
         },
         "outbound_trunk": {
           "name": "Upřednostněný odchozí SIP trunk",
-          "description": "Vyberte linku pro externí hovory tohoto telefonu. Výslovná volba v akci volání má přednost. Prázdná hodnota předvolbu vymaže."
+          "description": "Vyberte trunk pro externí hovory tohoto telefonu. Výslovná volba v akci volání má přednost. Prázdná hodnota předvolbu vymaže."
         },
         "busy_to": {
           "name": "Při obsazení nebo režimu nerušit",
